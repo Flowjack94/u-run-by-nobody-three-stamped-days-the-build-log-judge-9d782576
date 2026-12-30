@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = 'HargaPas. Sold to: Photographers, bakers, printers and small studios. Price: $9 per quote.\nThe page: HargaPas / Send us the request, get a ready-to-send price quote on one page. / For photographers, bakers, printers and small studios who lose sales while they do…\nThe Visitor, 74 out of 100: I see the quote, not the request it answers. Put one client message above the table, so I see what goes in.\nThe page now: HargaPas / Send us the request, get a ready-to-send price quote on one page. / Client message: “Hi Mira, can we use 4 of your bakery photos on Instagram and our website for one year? What would that cost?” / Your rates: Instagram $25 per photo per year, website $50. HargaPas returns: / Use | Calculation | Fee / Instagram, 1 year | 4 x $25 | $100 / Website, 1 year | 4 x $50 | $200 / Total: $300 · Valid until 2027-01-12 / For…\nThe Visitor, 89 out of 100, it stays: The client message is there now, and the table answers it line by line. Stay, I can see what I would send.'
+ENTRY = "HargaPas. Sold to: Photographers, bakers, printers and small studios. Price: $9 per quote.\nThe page: HargaPas / Send us the request, get a ready-to-send price quote on one page. / Client message: “Hi Mira, can we use 4 of your bakery photos on Instagram and our website…\nThe Visitor, 74 out of 100: I looked for who stands behind HargaPas, and found only Mira, in the client's message. Name who checks the quote twice.\nThe page now: HargaPas / Send us the request, get a ready-to-send price quote on one page. / Behind HargaPas: Lux 16, the founder, checks every quote twice before it goes out, with price quote writers Buffy 2, Kaimen Tie Studio and Anang Record Desk on the team. / Client message: “Hi Mira, can we use 4 of your bakery photos on Instagram and our website for one year? What would that cost?” / Your rates: Instagram $25 per photo per year, website $50.…\nThe Visitor, 83 out of 100, it stays: Lux 16 checks it twice, and the table is real. The team names read like filler, though."
 
 def main():
     assert 1 <= len(ENTRY) <= 1000
@@ -12,4 +12,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# Day 1 entry; updated with the latest stamped text on the following days.
+# Day 2 entry; updated with the latest stamped text, Day 3 follows.
